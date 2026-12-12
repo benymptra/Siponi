@@ -1,8 +1,8 @@
-Selamat datang di Renggang (v2.1.6)!
+Selamat datang di Siponi (v2.1.6)!
 
 Cara pemasangan:
-1. Seret Renggang.app ke folder Applications.
-2. Buka Renggang dari Applications. Aplikasi berjalan di menu bar (ikon notch).
+1. Seret Siponi.app ke folder Applications.
+2. Buka Siponi dari Applications. Aplikasi berjalan di menu bar (ikon notch).
 3. Arahkan kursor ke notch MacBook (atau pill di atas layar untuk Mac tanpa notch), klik ikon menu bar, atau tekan ⌥ Spasi untuk membuka panel.
 
 Pintasan bawaan:

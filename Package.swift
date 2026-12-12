@@ -2,29 +2,29 @@
 import PackageDescription
 
 let package = Package(
-    name: "Renggang",
+    name: "sipon",
     defaultLocalization: "id",
     platforms: [
         .macOS(.v15)
     ],
     products: [
         .library(
-            name: "RenggangCore",
-            targets: ["RenggangCore"]
+            name: "SiponiCore",
+            targets: ["SiponiCore"]
         ),
         .executable(
-            name: "Renggang",
-            targets: ["RenggangApp"]
+            name: "Siponi",
+            targets: ["SiponiApp"]
         ),
         .executable(
-            name: "RenggangTestRunner",
-            targets: ["RenggangTestRunner"]
+            name: "SiponiTestRunner",
+            targets: ["SiponiTestRunner"]
         )
     ],
     targets: [
         .target(
-            name: "RenggangCore",
-            path: "Sources/RenggangCore",
+            name: "SiponiCore",
+            path: "Sources/SiponiCore",
             resources: [
                 .process("Resources")
             ],
@@ -33,9 +33,9 @@ let package = Package(
             ]
         ),
         .executableTarget(
-            name: "RenggangApp",
-            dependencies: ["RenggangCore"],
-            path: "Sources/RenggangApp",
+            name: "SiponiApp",
+            dependencies: ["SiponiCore"],
+            path: "Sources/SiponiApp",
             swiftSettings: [
                 .swiftLanguageMode(.v6)
             ],
@@ -54,17 +54,17 @@ let package = Package(
             ]
         ),
         .executableTarget(
-            name: "RenggangTestRunner",
-            dependencies: ["RenggangCore"],
-            path: "Sources/RenggangTestRunner",
+            name: "SiponiTestRunner",
+            dependencies: ["SiponiCore"],
+            path: "Sources/SiponiTestRunner",
             swiftSettings: [
                 .swiftLanguageMode(.v6)
             ]
         ),
         .testTarget(
-            name: "RenggangTests",
-            dependencies: ["RenggangCore"],
-            path: "Tests/RenggangTests",
+            name: "SiponiTests",
+            dependencies: ["SiponiCore"],
+            path: "Tests/SiponiTests",
             swiftSettings: [
                 .swiftLanguageMode(.v6)
             ]

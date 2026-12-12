@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/app-icon.png" alt="Renggang App Icon" width="128" height="128" />
+  <img src="docs/app-icon.png" alt="Siponi App Icon" width="128" height="128" />
 </p>
 
-<h1 align="center">Renggang</h1>
+<h1 align="center">Siponi</h1>
 
 <p align="center">
   <strong>Aplikasi widget notch & menu bar macOS untuk MacBook Apple Silicon (M1/M2/M3/M4)</strong><br/>
@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Renggang Home Panel" width="880" />
+  <img src="docs/screenshots/home.png" alt="Siponi Home Panel" width="880" />
 </p>
 
 ---
 
 ## Ringkasan
 
-**Renggang** adalah aplikasi menu bar (`LSUIElement`) macOS yang memanfaatkan area notch MacBook (dan menyediakan *pill* melayang pada layar tanpa notch seperti MacBook M1 13"/Air) sebagai pusat produktivitas cepat: melihat agenda & gabung rapat, mengontrol musik + lirik, menjalankan Pomodoro interaktif, mengatur volume sistem secara native lewat CoreAudio, mencatat cepat, mengirim berkas via Tray, teleprompter, cermin kamera, jadwal shalat Indonesia, perekaman + transkripsi, hingga integrasi Multica.
+**Siponi** adalah aplikasi menu bar (`LSUIElement`) macOS yang memanfaatkan area notch MacBook (dan menyediakan *pill* melayang pada layar tanpa notch seperti MacBook M1 13"/Air) sebagai pusat produktivitas cepat: melihat agenda & gabung rapat, mengontrol musik + lirik, menjalankan Pomodoro interaktif, mengatur volume sistem secara native lewat CoreAudio, mencatat cepat, mengirim berkas via Tray, teleprompter, cermin kamera, jadwal shalat Indonesia, perekaman + transkripsi, hingga integrasi Multica.
 
 ## Tangkapan Layar
 
@@ -39,7 +39,7 @@
 - **Fokus (Pomodoro)**: Durasi fokus & jeda kustom, pemulihan *deadline* absolut setelah Mac sleep atau aplikasi dibuka ulang (`focus-state.json`).
 - **Musik & Lirik**: Apple Music & Spotify Desktop via Apple Events, 3 mode tampilan (`⌘ 1`, `⌘ 2`, `⌘ 3`), impor `.txt` & `.lrc` tersimpan lokal.
 - **Quick Note**: Autosave lokal (`notes.json`), pencarian cepat, dan ekspor Markdown (`.md`).
-- **Tray**: Seret berkas ke panel notch, pilih berkas, atau tempel (`⌘ V`) dari Finder; salinan aman dengan `NSFileCoordinator` + staging `.renggang-part` ke folder lokal/iCloud/OneDrive/Google Drive/kustom, serta **Klip Teks**.
+- **Tray**: Seret berkas ke panel notch, pilih berkas, atau tempel (`⌘ V`) dari Finder; salinan aman dengan `NSFileCoordinator` + staging `.siponi-part` ke folder lokal/iCloud/OneDrive/Google Drive/kustom, serta **Klip Teks**.
 - **Prompter**: Naskah `.txt`, mode Scroll (`0.5×–3.0×`, `Spasi`, `↑`/`↓`, `⌘ R`), dan mode Voice (macOS 26+) dengan proteksi konflik mikrofon.
 - **Cermin**: Pratinjau kamera `AVCaptureSession` tepat di bawah kamera MacBook, berhenti otomatis saat panel ditutup.
 - **Shalat**: Jadwal Subuh–Isya kota Indonesia via Aladhan API + cache lokal + gelembung pengingat (`15 menit`, `5 menit`, atau tepat waktu).
@@ -66,13 +66,13 @@ Persyaratan: Mac Apple Silicon (`arm64`), macOS 15.0+, Xcode / Swift 6 toolchain
 ./scripts/build-release.sh
 
 # Jalankan aplikasi
-open dist/Renggang.app
+open dist/Siponi.app
 ```
 
 ### Pengujian
 
 ```bash
-swift run RenggangTestRunner
+swift run SiponiTestRunner
 swift test
 ```
 
@@ -87,7 +87,7 @@ bash scripts/package-dmg.sh --local-test
 
 ```bash
 swift scripts/generate-icon.swift "$(pwd)"
-./dist/Renggang.app/Contents/MacOS/Renggang --capture-views docs/screenshots
+./dist/Siponi.app/Contents/MacOS/Siponi --capture-views docs/screenshots
 ```
 
 ## Kredit

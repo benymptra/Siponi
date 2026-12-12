@@ -5,9 +5,9 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>id</string>
     <key>CFBundleDisplayName</key>
-    <string>Renggang</string>
+    <string>Siponi</string>
     <key>CFBundleExecutable</key>
-    <string>Renggang</string>
+    <string>Siponi</string>
     <key>CFBundleIconFile</key>
     <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Renggang</string>
+    <string>Siponi</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -33,18 +33,18 @@
     <key>NSHumanReadableCopyright</key>
     <string>© 2026 Beny Machmud Putra. Semua hak dilindungi.</string>
     <key>NSCalendarsUsageDescription</key>
-    <string>Renggang membutuhkan akses Kalender untuk menampilkan agenda harian dan tautan rapat Anda di panel notch.</string>
+    <string>Siponi membutuhkan akses Kalender untuk menampilkan agenda harian dan tautan rapat Anda di panel notch.</string>
     <key>NSCalendarsFullAccessUsageDescription</key>
-    <string>Renggang membutuhkan akses Kalender lengkap untuk membaca jadwal acara dan tautan rapat Anda.</string>
+    <string>Siponi membutuhkan akses Kalender lengkap untuk membaca jadwal acara dan tautan rapat Anda.</string>
     <key>NSCameraUsageDescription</key>
-    <string>Renggang membutuhkan akses Kamera untuk menampilkan pratinjau Cermin sebelum rapat.</string>
+    <string>Siponi membutuhkan akses Kamera untuk menampilkan pratinjau Cermin sebelum rapat.</string>
     <key>NSMicrophoneUsageDescription</key>
-    <string>Renggang membutuhkan akses Mikrofon untuk merekam Memo Suara, Rapat, dan mode Prompter Voice.</string>
+    <string>Siponi membutuhkan akses Mikrofon untuk merekam Memo Suara, Rapat, dan mode Prompter Voice.</string>
     <key>NSSpeechRecognitionUsageDescription</key>
-    <string>Renggang menggunakan pengenalan ucapan di perangkat untuk transkripsi rekaman dan Prompter Voice.</string>
+    <string>Siponi menggunakan pengenalan ucapan di perangkat untuk transkripsi rekaman dan Prompter Voice.</string>
     <key>NSAppleEventsUsageDescription</key>
-    <string>Renggang membutuhkan izin Automasi untuk mengendalikan pemutaran Apple Music dan Spotify Desktop.</string>
+    <string>Siponi membutuhkan izin Automasi untuk mengendalikan pemutaran Apple Music dan Spotify Desktop.</string>
     <key>NSAudioCaptureUsageDescription</key>
-    <string>Renggang membutuhkan izin perekaman audio sistem untuk merekam suara rapat.</string>
+    <string>Siponi membutuhkan izin perekaman audio sistem untuk merekam suara rapat.</string>
 </dict>
 </plist>
