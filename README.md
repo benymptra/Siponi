@@ -89,7 +89,3 @@ bash scripts/package-dmg.sh --local-test
 swift scripts/generate-icon.swift "$(pwd)"
 ./dist/Siponi.app/Contents/MacOS/Siponi --capture-views docs/screenshots
 ```
-
-## Kredit
-
-Dikembangkan oleh **Beny Machmud Putra** ([@benymptra](https://github.com/benymptra)).
