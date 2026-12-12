@@ -1,0 +1,16 @@
+{
+  "sourceLanguage" : "id",
+  "strings" : {
+    "app.name" : {
+      "localizations" : {
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renggang"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
