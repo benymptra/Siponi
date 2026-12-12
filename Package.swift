@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "sipon",
+    name: "Siponi",
     defaultLocalization: "id",
     platforms: [
         .macOS(.v15)
